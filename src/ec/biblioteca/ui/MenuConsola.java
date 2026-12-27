@@ -56,7 +56,7 @@ public class MenuConsola {
     private void devolver() {
         int id = Integer.parseInt(leer("Número de préstamo"));
         BigDecimal multa = service.devolver(id, leerFecha("Fecha de devolución"));
-        System.out.println("Devolución registrada. Multa: " + multa.setScale(2) + " USD");
+        System.out.printf("Devolución registrada. Multa: %.2f USD%n", multa);
     }
 
     private void historial() {
