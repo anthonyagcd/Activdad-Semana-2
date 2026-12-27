@@ -1,6 +1,6 @@
 # Préstamos de biblioteca (Java 17)
 
-Capas: `ui`, `service` y `repository`.
+Capas: `ui`, `service` y `repository` (persistencia en `data/prestamos.csv` mediante `PrestamoRepositoryArchivo`).
 
 ```
 javac --release 17 -encoding UTF-8 -d out -sourcepath src src/ec/biblioteca/ui/Main.java
